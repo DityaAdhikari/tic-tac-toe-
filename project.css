@@ -1,0 +1,65 @@
+#controls {
+  margin: 15px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: 3px solid black;
+  background: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+body {
+  font-family: 'Courier New', monospace;
+  text-align: center;
+  background: #fff;
+}
+
+h1 {
+  margin: 20px;
+  font-size: 2rem;
+}
+
+.board {
+  width: 300px;
+  height: 300px;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  border-left: 10px solid black;
+  border-top: 10px solid black;
+}
+
+.cell {
+  border: 8px solid black;
+  border-left: none;
+  border-top: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+  cursor: pointer;
+  user-select: none;
+  font-family: 'Permanent Marker', cursive; /* hand-drawn look */
+}
+
+.cell.taken {
+  cursor: not-allowed;
+}
+
+#status {
+  margin-top: 15px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: 3px solid black;
+  background: none;
+  cursor: pointer;
+  font-family: inherit;
+}
